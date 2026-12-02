@@ -1,0 +1,23 @@
+{
+  "dataset": "MOT17 train sequences (images/gt read from the FRCNN folder)",
+  "folder_suffix": "FRCNN",
+  "validation": [
+    "MOT17-02",
+    "MOT17-04",
+    "MOT17-10",
+    "MOT17-11"
+  ],
+  "held_out": [
+    "MOT17-05",
+    "MOT17-09",
+    "MOT17-13"
+  ],
+  "hard_sequences": [
+    "MOT17-02",
+    "MOT17-05",
+    "MOT17-09"
+  ],
+  "hard_rule": "top 3 sequences by % of pedestrian boxes with visibility < 0.5",
+  "eval_class": 1,
+  "mot_format": "frame, id, x, y, w, h, conf"
+}
