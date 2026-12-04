@@ -1,0 +1,13 @@
+# Config B (Config 2): BoT-SORT with Optical Flow Camera Motion Compensation & Deep Re-ID (imgsz=960)
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.05
+new_track_thresh: 0.30
+track_buffer: 120
+match_thresh: 0.85
+fuse_score: True
+gmc_method: sparseOptFlow
+proximity_thresh: 0.15
+appearance_thresh: 0.70
+with_reid: True
+model: auto
